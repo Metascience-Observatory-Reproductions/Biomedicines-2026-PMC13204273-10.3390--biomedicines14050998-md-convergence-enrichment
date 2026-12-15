@@ -1,0 +1,4 @@
+panel,S10_columns,bars_plotted,file_values,bars_equal_file_value,tolerance,max_abs_bar_minus_printed,max_abs_bar_minus_unrounded_generated,bars_closer_to_unrounded_generated
+A,RMSD_SE_pct+Rg_SE_pct+SASA_SE_pct,30,30,30,half a unit of the last printed digit,5.00e-03,4.24e-04,29
+B,Cosine_PC1,10,10,10,half a unit of the last printed digit,4.34e-04,9.93e-06,10
+C,Subspace_Overlap,10,10,10,half a unit of the last printed digit,4.22e-04,1.08e-04,8
