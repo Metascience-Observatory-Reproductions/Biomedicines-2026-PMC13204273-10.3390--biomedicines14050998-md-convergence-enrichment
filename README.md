@@ -288,6 +288,7 @@ cover the rest of the reproduction.
 | `figure_S17_bars.csv` | the 50 bars of Supplementary Figure S17 in axis units |
 | `figure_comparison.csv` | per-panel agreement of Supplementary Figure S17 with Table S10 |
 | `make_overlays.py` | draws Table S10's values on Supplementary Figure S17 |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `overlays/figure_S17_overlay.png` | the overlay |
 | `requirements.txt` | Python packages |
 | `sources/` | the article's supplementary zip and its contents (not committed); `extract_figure_points.py` and `make_overlays.py` need `sources/zip/Supplementary_Information.pdf` |
@@ -300,8 +301,8 @@ pip install -r requirements.txt
 python replay.py
 python checks.py
 Rscript replay.R
-python extract_figure_points.py   # needs sources/zip/Supplementary_Information.pdf
-python make_overlays.py
+python extract_figure_points.py   # first downloads what it reads into sources/ (fetch_sources.py)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 

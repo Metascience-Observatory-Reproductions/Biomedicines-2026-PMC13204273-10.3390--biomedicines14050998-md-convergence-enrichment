@@ -20,6 +20,10 @@ import pymupdf                           # noqa: E402
 
 from extract_figure_points import PAGE, PDF, read_figure   # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "overlays" / "figure_S17_overlay.png"
 ZOOM = 6.0                                       # pixels per PDF point
